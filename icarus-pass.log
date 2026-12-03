@@ -1,0 +1,27 @@
+# Icarus Verilog 12.0, SystemVerilog 2012. Archived run on 2026-11-30.
+# The PASS messages are reproduced verbatim. The local path in the simulator's final line is omitted.
+PASS: automatic mode
+PASS: pause, one step per SW0 rising edge, and debounce
+PASS: display shows 0, led=0000
+PASS: display shows 1, led=0001
+PASS: display shows 2, led=0010
+PASS: display shows 3, led=0011
+PASS: display shows 4, led=0100
+PASS: display shows 5, led=0101
+PASS: display shows 6, led=0110
+PASS: display shows 7, led=0111
+PASS: display shows 8, led=1000
+PASS: display shows 9, led=1001
+PASS: display shows 10, led=1010
+PASS: display shows 11, led=1011
+PASS: display shows 12, led=1100
+PASS: display shows 13, led=1101
+PASS: display shows 14, led=1110
+PASS: display shows 15, led=1111
+PASS: display shows 0, led=0000
+PASS: return to automatic after wrap
+PASS: active reset in automatic mode
+PASS: automatic mode resumes from a nonzero count
+PASS: display shows 8, led=1000
+PASS: all extended Basys 3 counter checks
+# Simulation finished at 71,499,990 ns.
